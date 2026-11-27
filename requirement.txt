@@ -1,0 +1,9 @@
+# requirements.txt — Virtual Library Management
+#
+# This project uses only the Python standard library.
+# No external packages are needed, so there is nothing to install.
+#
+# Required Python version: 3.8 or newer
+#
+# Run the program with:
+#   python library.py
